@@ -1,4 +1,4 @@
-# E-commerce Synthetic Dataset & Analysis
+# E-commerce Dataset & Analysis
 
 This repository contains a synthetic e-commerce dataset built from scratch, 
 along with two exploratory notebooks:
